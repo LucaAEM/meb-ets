@@ -1,6 +1,6 @@
 # Maximum-Entropy Bootstrap Ensembles for Exponential Smoothing
 
-Code and selected result summaries accompanying the manuscript *Maximum-Entropy Bootstrap Ensembles for Exponential Smoothing: Model Selection, Parameter and Forecast Aggregation*, by Livio Fenga and Luca Biazzo.
+Code and selected result summaries by Livio Fenga and Luca Biazzo.
 
 ## Scope
 
